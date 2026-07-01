@@ -66,7 +66,7 @@ The **HR Analytics Dashboard** is an interactive Power BI project that helps HR 
 - Data Modeling
 - Data Cleaning
 - Data Visualization
-<img width="820" height="473" alt="Hr_slicer" src="https://github.com/user-attachments/assets/ef26ab46-d785-4d6b-ab3f-8a95b03d053c" />
+<img width="819" height="469" alt="Hr_Dashboard" src="https://github.com/user-attachments/assets/3ae63107-3ea0-4746-94f5-734eaee98088" />
 
 
 
